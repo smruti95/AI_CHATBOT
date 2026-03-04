@@ -1,0 +1,8 @@
+python-dotenv # For loading environment variables from .env file
+Django # Web framework for building the chatbot application
+Pillow # For image processing in OCR
+openai # For integrating OpenAI's language models
+PyPDF2 # For extracting text from PDF files
+python-multipart # For handling file uploads in Django
+pytesseract # For OCR functionality
+google-generativeai # For integrating Google's Generative AI models
